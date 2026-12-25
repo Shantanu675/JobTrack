@@ -1,0 +1,151 @@
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+@import "tailwindcss";
+
+:root {
+  font-family: "Inter", sans-serif;
+  color: #111827;
+  background: #F8FAFC;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --color-primary: #4F46E5;
+  --color-primary-hover: #4338CA;
+  --color-background: #F8FAFC;
+  --color-surface: #FFFFFF;
+  --color-text: #111827;
+  --color-muted: #64748B;
+  --color-border: #E2E8F0;
+  --color-success: #10B981;
+  --color-warning: #F59E0B;
+  --color-danger: #EF4444;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--color-background);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::selection {
+  background: #E0E7FF;
+  color: #312E81;
+}
+
+/* JobTrack Calendar Styling */
+.rbc-calendar {
+  font-family: "Inter", sans-serif;
+  color: #111827;
+}
+
+.rbc-toolbar {
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.rbc-toolbar button {
+  border: 1px solid #E2E8F0;
+  color: #475569;
+  border-radius: 8px;
+  padding: 7px 12px;
+  font-size: 13px;
+  font-weight: 500;
+  background: #FFFFFF;
+}
+
+.rbc-toolbar button:hover {
+  background: #F1F5F9;
+  color: #4F46E5;
+}
+
+.rbc-toolbar button.rbc-active {
+  background: #4F46E5;
+  border-color: #4F46E5;
+  color: #FFFFFF;
+  box-shadow: none;
+}
+
+.rbc-toolbar button:focus {
+  outline: none;
+}
+
+.rbc-header {
+  padding: 12px 4px;
+  color: #64748B;
+  font-size: 12px;
+  font-weight: 600;
+  border-bottom: 1px solid #E2E8F0;
+}
+
+.rbc-month-view,
+.rbc-time-view,
+.rbc-agenda-view {
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.rbc-day-bg {
+  border-left: 1px solid #F1F5F9;
+}
+
+.rbc-off-range-bg {
+  background: #F8FAFC;
+}
+
+.rbc-today {
+  background: #EEF2FF;
+}
+
+.rbc-date-cell {
+  padding: 7px;
+  font-size: 13px;
+}
+
+.rbc-show-more {
+  color: #4F46E5;
+  font-weight: 600;
+}
+
+.rbc-event {
+  border: none !important;
+}
+
+.rbc-event:focus {
+  outline: 2px solid #818CF8;
+  outline-offset: 1px;
+}
+
+.rbc-agenda-view table {
+  border: 0;
+}
+
+.rbc-agenda-view table thead th {
+  padding: 12px;
+  color: #64748B;
+  border-bottom: 1px solid #E2E8F0;
+}

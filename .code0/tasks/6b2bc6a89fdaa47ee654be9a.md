@@ -5,10 +5,10 @@ Repositories: shantanu675/jobtrack
 
 ## Tasks
 
-- [ ] Initialize Node.js project and install dependencies
-- [ ] Set up MongoDB Atlas connection and User model
-- [ ] Implement registration and login endpoints
-- [ ] Create auth middleware for route protection
+- [x] Initialize Node.js project and install dependencies
+- [x] Set up MongoDB Atlas connection and User model
+- [x] Implement registration and login endpoints
+- [x] Create auth middleware for route protection
 
 ---
 
